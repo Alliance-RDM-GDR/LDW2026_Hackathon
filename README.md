@@ -4,7 +4,6 @@ In an age where data sovereignty is more and more important, Canadian researcher
 
 Date: Feb 11, 10:30am PST/1:30pm EST 
 Duration: 2 hours 
-Please register: https://engagedri-ca.zoom.us/meeting/register/WQK4iYcsStyv8JJROYfwRQ#/registration 
 
 //
 # Où se trouvent les (méta)données ? Marathon de programmation visant à accroître la découvrabilité des dépôts de données de recherche canadiens grâce aux métadonnées re3data
@@ -13,4 +12,3 @@ Please register: https://engagedri-ca.zoom.us/meeting/register/WQK4iYcsStyv8JJRO
 
 Date : 11 février, de 10 h 30 à 12 h 30 (HNP) ou de 13 h 30 à 15 h 30 (HE)
 Durée : 2 heures
-Veuillez vous inscrire à l’aide du lien suivant : https://engagedri-ca.zoom.us/meeting/register/WQK4iYcsStyv8JJROYfwRQ#/registration
